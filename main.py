@@ -10,3 +10,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def calculator():
+    a = float(input("Введите число: "))
+    b = float(input("Введите второе число: "))
+    print(f"Сумма: {a + b}")
