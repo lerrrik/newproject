@@ -10,3 +10,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+import time
+
+def timer():
+    seconds = int(input("Введите секунды: "))
+    for i in range(seconds, 0, -1):
+        print(f"{i} сек")
+        time.sleep(1)
+    print("Время вышло!")
